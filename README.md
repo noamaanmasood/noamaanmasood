@@ -20,9 +20,10 @@ A passionate CS student building real-world projects from scratch.
 ## 🚀 Projects
 
 ### 💸 Expense Tracker
-A personal finance app to track expenses and manage monthly budgets.
-- Built with React, localStorage, and deployed on Vercel
-- Features real-time budget tracking with a progress bar
+A full-stack personal finance app to track expenses and manage monthly budgets.
+- Frontend built with React, backend with Node.js and Express
+- SQLite database for persistent data storage
+- REST API with GET, POST and DELETE endpoints
 - **[Live Demo]((https://expense-tracker-gamma-lac.vercel.app/))** ·
 - **[GitHub](https://github.com/noamaanmasood/expense-tracker)**
 
